@@ -1,0 +1,7 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =5
+let g:netrw_dirhist_5='/Users/ryanli/.vim'
+let g:netrw_dirhist_4='/Users/ryanli/Documents/School/4B/ECE459/ece459-1251-a3-r433li/.git'
+let g:netrw_dirhist_3='/Users/ryanli/.cargo'
+let g:netrw_dirhist_2='/Users/ryanli/Documents/School/4A/CS451/cs451-f24/.git'
+let g:netrw_dirhist_1='/Users/ryanli'
